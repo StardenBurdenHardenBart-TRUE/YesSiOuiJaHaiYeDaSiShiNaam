@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_horizontal"
+    android:background="@drawable/backgroundpixel"> <ImageView
+    android:id="@+id/imgMakanan"
+    android:layout_width="250dp"
+    android:layout_height="250dp"
+    android:scaleType="centerCrop"
+    android:layout_marginTop="40dp"
+    android:layout_marginBottom="20dp" />
+
+    <TextView
+        android:id="@+id/tvNama"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#660500"
+        android:fontFamily="@font/press_start_2p" />
+
+    <TextView
+        android:id="@+id/tvKalori"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="14sp"
+        android:layout_marginTop="10dp"
+        android:textColor="#660500"
+        android:fontFamily="@font/press_start_2p" />
+
+    <TextView
+        android:id="@+id/tvHarga"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:layout_marginTop="20dp"
+        android:paddingHorizontal="15dp"
+        android:paddingVertical="10dp"
+        android:background="@drawable/bg_button_bulat"
+        android:textColor="#FFFFFF"
+        android:fontFamily="@font/press_start_2p" />
+
+</LinearLayout>
